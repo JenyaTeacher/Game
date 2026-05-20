@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Неоновий Ловець</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="gameContainer">
+        <!-- Ігровий інтерфейс -->
+        <div id="ui">
+            <div id="scoreBoard">Рахунок: <span id="score">0</span></div>
+            <div id="livesBoard"><span id="lives">❤️❤️❤️</span></div>
+        </div>
+        
+        <!-- Ігрове поле -->
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- Екран програшу -->
+        <div id="gameOver">
+            <h2>СИСТЕМА ВПАЛА</h2>
+            <p>Ваш рахунок: <strong><span id="finalScore">0</span></strong></p>
+            <button id="restartBtn">ПЕРЕЗАПУСК</button>
+        </div>
+
+        <!-- Керування для мобільних (тільки Вліво / Вправо) -->
+        <div id="mobileControls">
+            <div class="mobile-btn" id="btnLeft">ᐊ</div>
+            <div class="mobile-btn" id="btnRight">ᐅ</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
